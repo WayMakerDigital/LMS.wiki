@@ -1,0 +1,1 @@
+This project relates to the analysis, design, development, implementation and evaluation of Learning Management System Custom Built API for WayMaker Digital and other online course websites.
