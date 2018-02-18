@@ -1,4 +1,4 @@
-
+DIAGRAM
 https://www.draw.io/#G1SAo6afIgD26VZnpgjJMWggXtsL4aG4eu
 
 ![](https://storage.googleapis.com/bc3_production_blobs/45f9f38c-0cef-11e8-a02c-a0369f740e00?GoogleAccessId=bc3-production-storage%40bc3-production.iam.gserviceaccount.com&Expires=1518923391&Signature=cg3tYL70mf2zl97Pz8TMJ%2FUMGmX%2FQEWjOCR%2BZL603e31oJ6%2FILAT3I3q%2B6D9w6HEW4YoLyvMiHMOnIgdIyiHjhof20kjqbqGwqQMhVSJR7Cit9WleYjiOUW0wcQfYp8W9UMqaQU88OmeC8GAZGJKec184sD%2BOy%2FLXa%2BRjPbSLLQwyjNFhzmVGcoVM6oiivGY9u7xFn3owVOwmxocF3dv8PHQXE%2Fen6Ci2V2zZiKeGHWqnxKtj2YIxyXVLCml65xFm%2Ba%2BTYGr4BZ7nAUFSMz4qQmsuTtJgW6TM7W9sTUI9cnXn3%2FOg5fWGYQ9b8EGFVoFlJLVt6CyEEkf7kRJXhJ0vw%3D%3D&response-content-type=image%2Fjpeg&response-content-disposition=attachment%3B+filename%3D%22API+Design+Draft.jpg%22%3B+filename%2A%3DUTF-8%27%27API%2520Design%2520Draft.jpg, )
